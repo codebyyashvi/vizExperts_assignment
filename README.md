@@ -15,7 +15,9 @@ A Python computer-vision pipeline that compares a real inspection photograph aga
    - **Scale-aware classification**:
      - **Large structural parts** (`area >= 100,000 px`, e.g., `box`, `Side cover-1`): verified via boundary silhouette contrast (`boundary_grad`), since large flat metal surfaces naturally have low interior texture.
      - **Medium & small parts** (`area < 100,000 px`, e.g., bolts, nuts, washers, plates): scored using a weighted combination of interior gradient, interior intensity variation, and boundary edge support:
-       $$\text{score} = 0.5 \cdot \text{interior\_grad} + 0.3 \cdot \text{interior\_std} + 0.2 \cdot \text{boundary\_grad}$$
+       ```text
+       score = 0.5 * interior_grad + 0.3 * interior_std + 0.2 * boundary_grad
+       ```
 
 3. **Peer-Group Consistency Check**
    - Groups similar fasteners by normalized name prefix (e.g., `Bolts_M8_*`, `hex nut style 1 ...`) for visible parts with `5,000 <= area < 100,000 px`.
