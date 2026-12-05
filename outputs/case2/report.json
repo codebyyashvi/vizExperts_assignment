@@ -1,0 +1,477 @@
+{
+  "summary": {
+    "total_parts_in_json": 32,
+    "present_count": 20,
+    "absent_count": 2,
+    "not_visible_in_cad_count": 10,
+    "all_visible_parts_present": false,
+    "absent_parts": [
+      "Bolts_M8_2",
+      "Bolts_M8_1"
+    ]
+  },
+  "parts": [
+    {
+      "name": "Side cover 2",
+      "stencil_value": 1,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Side cover-1",
+      "stencil_value": 2,
+      "pixel_area": 543870,
+      "status": "present",
+      "score": 92.73,
+      "interior_grad": 4.36,
+      "interior_std": 10.2,
+      "boundary_grad": 92.73,
+      "bbox": [
+        1038,
+        622,
+        1914,
+        1319
+      ]
+    },
+    {
+      "name": "Large_washer-2",
+      "stencil_value": 3,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Large_washer-3",
+      "stencil_value": 4,
+      "pixel_area": 40,
+      "status": "present",
+      "score": 72.38,
+      "interior_grad": 45.13,
+      "interior_std": 51.61,
+      "boundary_grad": 171.65,
+      "bbox": [
+        547,
+        1337,
+        585,
+        1468
+      ]
+    },
+    {
+      "name": "Large_washer-4",
+      "stencil_value": 5,
+      "pixel_area": 37,
+      "status": "present",
+      "score": 80.37,
+      "interior_grad": 26.89,
+      "interior_std": 52.0,
+      "boundary_grad": 256.61,
+      "bbox": [
+        504,
+        435,
+        541,
+        559
+      ]
+    },
+    {
+      "name": "Large_washer-5",
+      "stencil_value": 6,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Large_washer-1",
+      "stencil_value": 7,
+      "pixel_area": 58,
+      "status": "present",
+      "score": 74.98,
+      "interior_grad": 49.71,
+      "interior_std": 47.62,
+      "boundary_grad": 179.18,
+      "bbox": [
+        547,
+        1332,
+        573,
+        1467
+      ]
+    },
+    {
+      "name": "Small_Washer_2",
+      "stencil_value": 8,
+      "pixel_area": 1513,
+      "status": "present",
+      "score": 63.22,
+      "interior_grad": 25.3,
+      "interior_std": 64.88,
+      "boundary_grad": 155.54,
+      "bbox": [
+        534,
+        288,
+        2372,
+        1611
+      ]
+    },
+    {
+      "name": "Small_Washer_1",
+      "stencil_value": 9,
+      "pixel_area": 1000,
+      "status": "present",
+      "score": 35.97,
+      "interior_grad": 18.42,
+      "interior_std": 30.78,
+      "boundary_grad": 87.65,
+      "bbox": [
+        504,
+        413,
+        1914,
+        1319
+      ]
+    },
+    {
+      "name": "Nuts_M10_5",
+      "stencil_value": 10,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Nuts_M10_4",
+      "stencil_value": 11,
+      "pixel_area": 24,
+      "status": "present",
+      "score": 80.29,
+      "interior_grad": 52.42,
+      "interior_std": 43.95,
+      "boundary_grad": 204.48,
+      "bbox": [
+        547,
+        1359,
+        574,
+        1467
+      ]
+    },
+    {
+      "name": "Nuts_M10_3",
+      "stencil_value": 12,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Nuts_M10_2",
+      "stencil_value": 13,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Nuts_M10_1",
+      "stencil_value": 14,
+      "pixel_area": 60,
+      "status": "present",
+      "score": 60.75,
+      "interior_grad": 18.91,
+      "interior_std": 53.25,
+      "boundary_grad": 176.59,
+      "bbox": [
+        504,
+        413,
+        544,
+        559
+      ]
+    },
+    {
+      "name": "Bolts_M10_5",
+      "stencil_value": 15,
+      "pixel_area": 4292,
+      "status": "present",
+      "score": 70.48,
+      "interior_grad": 39.41,
+      "interior_std": 48.2,
+      "boundary_grad": 181.6,
+      "bbox": [
+        548,
+        1163,
+        1871,
+        1467
+      ]
+    },
+    {
+      "name": "Bolts_M10_4",
+      "stencil_value": 16,
+      "pixel_area": 1746,
+      "status": "present",
+      "score": 56.14,
+      "interior_grad": 22.27,
+      "interior_std": 62.16,
+      "boundary_grad": 131.76,
+      "bbox": [
+        534,
+        288,
+        2371,
+        1611
+      ]
+    },
+    {
+      "name": "Bolts_M10_3",
+      "stencil_value": 17,
+      "pixel_area": 787,
+      "status": "present",
+      "score": 34.71,
+      "interior_grad": 21.23,
+      "interior_std": 26.56,
+      "boundary_grad": 80.61,
+      "bbox": [
+        539,
+        413,
+        1915,
+        1320
+      ]
+    },
+    {
+      "name": "Bolts_M10_2",
+      "stencil_value": 18,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Bolts_M10_1",
+      "stencil_value": 19,
+      "pixel_area": 4752,
+      "status": "present",
+      "score": 67.21,
+      "interior_grad": 35.22,
+      "interior_std": 51.94,
+      "boundary_grad": 170.08,
+      "bbox": [
+        505,
+        413,
+        585,
+        1467
+      ]
+    },
+    {
+      "name": "Nuts_M8_6",
+      "stencil_value": 20,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Nuts_M8_5",
+      "stencil_value": 21,
+      "pixel_area": 66,
+      "status": "present",
+      "score": 80.44,
+      "interior_grad": 43.65,
+      "interior_std": 39.33,
+      "boundary_grad": 234.09,
+      "bbox": [
+        1080,
+        1167,
+        1195,
+        1300
+      ]
+    },
+    {
+      "name": "Nuts_M8_4",
+      "stencil_value": 22,
+      "pixel_area": 122,
+      "status": "present",
+      "score": 79.32,
+      "interior_grad": 41.59,
+      "interior_std": 40.41,
+      "boundary_grad": 232.03,
+      "bbox": [
+        539,
+        414,
+        1871,
+        1294
+      ]
+    },
+    {
+      "name": "Nuts_M8_3",
+      "stencil_value": 23,
+      "pixel_area": 129,
+      "status": "present",
+      "score": 22.13,
+      "interior_grad": 6.82,
+      "interior_std": 33.39,
+      "boundary_grad": 43.52,
+      "bbox": [
+        580,
+        650,
+        1192,
+        1461
+      ]
+    },
+    {
+      "name": "Nuts_M8_2",
+      "stencil_value": 24,
+      "pixel_area": 2267,
+      "status": "present",
+      "score": 56.39,
+      "interior_grad": 25.7,
+      "interior_std": 62.11,
+      "boundary_grad": 124.53,
+      "bbox": [
+        535,
+        288,
+        2371,
+        1611
+      ]
+    },
+    {
+      "name": "Nuts_M8_1",
+      "stencil_value": 25,
+      "pixel_area": 30,
+      "status": "present",
+      "score": 62.51,
+      "interior_grad": 21.21,
+      "interior_std": 15.31,
+      "boundary_grad": 236.56,
+      "bbox": [
+        540,
+        429,
+        545,
+        547
+      ]
+    },
+    {
+      "name": "Bolts_M8_6",
+      "stencil_value": 26,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Bolts_M8_5",
+      "stencil_value": 27,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "Bolts_M8_4",
+      "stencil_value": 28,
+      "pixel_area": 11937,
+      "status": "present",
+      "score": 79.6,
+      "interior_grad": 49.85,
+      "interior_std": 31.83,
+      "boundary_grad": 225.65,
+      "bbox": [
+        580,
+        1167,
+        1195,
+        1456
+      ]
+    },
+    {
+      "name": "Bolts_M8_3",
+      "stencil_value": 29,
+      "pixel_area": 11617,
+      "status": "present",
+      "score": 71.51,
+      "interior_grad": 42.64,
+      "interior_std": 30.61,
+      "boundary_grad": 205.06,
+      "bbox": [
+        540,
+        423,
+        1871,
+        1294
+      ]
+    },
+    {
+      "name": "Bolts_M8_2",
+      "stencil_value": 30,
+      "pixel_area": 12172,
+      "status": "absent",
+      "score": 20.24,
+      "interior_grad": 16.01,
+      "interior_std": 11.13,
+      "boundary_grad": 44.46,
+      "bbox": [
+        1073,
+        651,
+        1192,
+        786
+      ]
+    },
+    {
+      "name": "Bolts_M8_1",
+      "stencil_value": 31,
+      "pixel_area": 12333,
+      "status": "absent",
+      "score": 17.68,
+      "interior_grad": 16.97,
+      "interior_std": 14.2,
+      "boundary_grad": 24.69,
+      "bbox": [
+        1766,
+        658,
+        1888,
+        791
+      ]
+    },
+    {
+      "name": "Box",
+      "stencil_value": 32,
+      "pixel_area": 1683406,
+      "status": "present",
+      "score": 131.01,
+      "interior_grad": 6.09,
+      "interior_std": 17.62,
+      "boundary_grad": 131.01,
+      "bbox": [
+        535,
+        288,
+        2371,
+        1611
+      ]
+    }
+  ]
+}
