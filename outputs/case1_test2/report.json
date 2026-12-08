@@ -1,0 +1,509 @@
+{
+  "summary": {
+    "total_parts_in_json": 32,
+    "present_count": 29,
+    "absent_count": 0,
+    "not_visible_in_cad_count": 3,
+    "all_visible_parts_present": true,
+    "absent_parts": []
+  },
+  "parts": [
+    {
+      "name": "side_cover",
+      "stencil_value": 1,
+      "pixel_area": 4333,
+      "status": "present",
+      "score": 83.94,
+      "interior_grad": 61.54,
+      "interior_std": 48.52,
+      "boundary_grad": 193.07,
+      "bbox": [
+        1254,
+        192,
+        3074,
+        2120
+      ]
+    },
+    {
+      "name": "box",
+      "stencil_value": 2,
+      "pixel_area": 2672169,
+      "status": "present",
+      "score": 160.23,
+      "interior_grad": 6.22,
+      "interior_std": 19.14,
+      "boundary_grad": 160.23,
+      "bbox": [
+        1254,
+        193,
+        3074,
+        2120
+      ]
+    },
+    {
+      "name": "slanted_plate",
+      "stencil_value": 3,
+      "pixel_area": 358,
+      "status": "present",
+      "score": 20.55,
+      "interior_grad": 11.59,
+      "interior_std": 15.49,
+      "boundary_grad": 50.57,
+      "bbox": [
+        1404,
+        918,
+        2782,
+        2056
+      ]
+    },
+    {
+      "name": "small_washer_2",
+      "stencil_value": 4,
+      "pixel_area": 700,
+      "status": "present",
+      "score": 23.01,
+      "interior_grad": 14.49,
+      "interior_std": 15.14,
+      "boundary_grad": 56.11,
+      "bbox": [
+        1405,
+        878,
+        2935,
+        2057
+      ]
+    },
+    {
+      "name": "small_washer_1",
+      "stencil_value": 5,
+      "pixel_area": 531,
+      "status": "present",
+      "score": 31.42,
+      "interior_grad": 18.8,
+      "interior_std": 25.28,
+      "boundary_grad": 72.18,
+      "bbox": [
+        1517,
+        633,
+        2782,
+        2056
+      ]
+    },
+    {
+      "name": "large_washer_5",
+      "stencil_value": 6,
+      "pixel_area": 14443,
+      "status": "present",
+      "score": 25.55,
+      "interior_grad": 17.89,
+      "interior_std": 17.57,
+      "boundary_grad": 56.67,
+      "bbox": [
+        1405,
+        879,
+        2934,
+        2055
+      ]
+    },
+    {
+      "name": "large_washer_4",
+      "stencil_value": 7,
+      "pixel_area": 25535,
+      "status": "present",
+      "score": 31.66,
+      "interior_grad": 22.05,
+      "interior_std": 24.84,
+      "boundary_grad": 65.9,
+      "bbox": [
+        1243,
+        888,
+        2863,
+        2042
+      ]
+    },
+    {
+      "name": "large_washer_3",
+      "stencil_value": 8,
+      "pixel_area": 12775,
+      "status": "present",
+      "score": 34.56,
+      "interior_grad": 20.28,
+      "interior_std": 27.26,
+      "boundary_grad": 81.2,
+      "bbox": [
+        1262,
+        879,
+        2934,
+        2091
+      ]
+    },
+    {
+      "name": "large_washer_2",
+      "stencil_value": 9,
+      "pixel_area": 17200,
+      "status": "present",
+      "score": 37.69,
+      "interior_grad": 25.68,
+      "interior_std": 27.87,
+      "boundary_grad": 82.47,
+      "bbox": [
+        1554,
+        633,
+        2648,
+        2052
+      ]
+    },
+    {
+      "name": "large_washer_1",
+      "stencil_value": 10,
+      "pixel_area": 23418,
+      "status": "present",
+      "score": 27.07,
+      "interior_grad": 15.78,
+      "interior_std": 18.62,
+      "boundary_grad": 67.96,
+      "bbox": [
+        2658,
+        879,
+        2934,
+        1133
+      ]
+    },
+    {
+      "name": "M10_nuts_5",
+      "stencil_value": 11,
+      "pixel_area": 291,
+      "status": "present",
+      "score": 22.15,
+      "interior_grad": 12.26,
+      "interior_std": 17.97,
+      "boundary_grad": 53.17,
+      "bbox": [
+        1450,
+        961,
+        2836,
+        2056
+      ]
+    },
+    {
+      "name": "M10_nuts_4",
+      "stencil_value": 12,
+      "pixel_area": 211,
+      "status": "present",
+      "score": 36.14,
+      "interior_grad": 21.84,
+      "interior_std": 29.79,
+      "boundary_grad": 81.44,
+      "bbox": [
+        2079,
+        633,
+        2752,
+        2041
+      ]
+    },
+    {
+      "name": "M10_nuts_3",
+      "stencil_value": 13,
+      "pixel_area": 199,
+      "status": "present",
+      "score": 38.71,
+      "interior_grad": 19.01,
+      "interior_std": 43.18,
+      "boundary_grad": 81.23,
+      "bbox": [
+        1243,
+        890,
+        2916,
+        1987
+      ]
+    },
+    {
+      "name": "M10_nuts_2",
+      "stencil_value": 14,
+      "pixel_area": 72,
+      "status": "present",
+      "score": 89.1,
+      "interior_grad": 64.26,
+      "interior_std": 31.6,
+      "boundary_grad": 237.48,
+      "bbox": [
+        1261,
+        888,
+        1705,
+        2091
+      ]
+    },
+    {
+      "name": "M10_nuts_1",
+      "stencil_value": 15,
+      "pixel_area": 105,
+      "status": "present",
+      "score": 29.8,
+      "interior_grad": 17.83,
+      "interior_std": 22.86,
+      "boundary_grad": 70.13,
+      "bbox": [
+        2589,
+        1883,
+        2761,
+        2025
+      ]
+    },
+    {
+      "name": "M8_nuts_3",
+      "stencil_value": 16,
+      "pixel_area": 6916,
+      "status": "present",
+      "score": 30.89,
+      "interior_grad": 14.73,
+      "interior_std": 34.84,
+      "boundary_grad": 65.37,
+      "bbox": [
+        1450,
+        634,
+        2647,
+        2054
+      ]
+    },
+    {
+      "name": "M8_nuts_6",
+      "stencil_value": 17,
+      "pixel_area": 267,
+      "status": "present",
+      "score": 51.98,
+      "interior_grad": 38.23,
+      "interior_std": 33.76,
+      "boundary_grad": 113.67,
+      "bbox": [
+        2494,
+        659,
+        2916,
+        2041
+      ]
+    },
+    {
+      "name": "M8_nuts_5",
+      "stencil_value": 18,
+      "pixel_area": 114,
+      "status": "present",
+      "score": 29.97,
+      "interior_grad": 16.61,
+      "interior_std": 22.22,
+      "boundary_grad": 75.0,
+      "bbox": [
+        2143,
+        1104,
+        2867,
+        2017
+      ]
+    },
+    {
+      "name": "M8_nuts_4",
+      "stencil_value": 19,
+      "pixel_area": 84,
+      "status": "present",
+      "score": 31.56,
+      "interior_grad": 22.39,
+      "interior_std": 21.47,
+      "boundary_grad": 69.62,
+      "bbox": [
+        2080,
+        1470,
+        2259,
+        1627
+      ]
+    },
+    {
+      "name": "M8_nuts_1",
+      "stencil_value": 20,
+      "pixel_area": 394,
+      "status": "present",
+      "score": 33.97,
+      "interior_grad": 17.88,
+      "interior_std": 32.63,
+      "boundary_grad": 76.22,
+      "bbox": [
+        1244,
+        659,
+        2915,
+        2090
+      ]
+    },
+    {
+      "name": "M8_nuts_2",
+      "stencil_value": 21,
+      "pixel_area": 109,
+      "status": "present",
+      "score": 48.25,
+      "interior_grad": 37.93,
+      "interior_std": 21.56,
+      "boundary_grad": 114.08,
+      "bbox": [
+        1261,
+        889,
+        1711,
+        2052
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "stencil_value": 22,
+      "pixel_area": 20258,
+      "status": "present",
+      "score": 44.41,
+      "interior_grad": 33.41,
+      "interior_std": 34.21,
+      "boundary_grad": 87.18,
+      "bbox": [
+        2589,
+        1883,
+        2761,
+        2041
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "stencil_value": 23,
+      "pixel_area": 24811,
+      "status": "present",
+      "score": 45.84,
+      "interior_grad": 37.49,
+      "interior_std": 32.65,
+      "boundary_grad": 86.49,
+      "bbox": [
+        2080,
+        1471,
+        2259,
+        1652
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "stencil_value": 24,
+      "pixel_area": 30763,
+      "status": "present",
+      "score": 41.54,
+      "interior_grad": 31.09,
+      "interior_std": 33.42,
+      "boundary_grad": 79.85,
+      "bbox": [
+        2494,
+        660,
+        2915,
+        1123
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "stencil_value": 25,
+      "pixel_area": 31493,
+      "status": "present",
+      "score": 33.4,
+      "interior_grad": 30.42,
+      "interior_std": 26.73,
+      "boundary_grad": 50.84,
+      "bbox": [
+        1450,
+        962,
+        1640,
+        1174
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "stencil_value": 26,
+      "pixel_area": 20102,
+      "status": "present",
+      "score": 44.02,
+      "interior_grad": 30.65,
+      "interior_std": 24.41,
+      "boundary_grad": 106.89,
+      "bbox": [
+        1555,
+        1931,
+        1711,
+        2090
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "stencil_value": 27,
+      "pixel_area": 3107,
+      "status": "present",
+      "score": 82.09,
+      "interior_grad": 66.52,
+      "interior_std": 42.99,
+      "boundary_grad": 179.66,
+      "bbox": [
+        1244,
+        889,
+        1279,
+        1019
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "stencil_value": 28,
+      "pixel_area": 18,
+      "status": "present",
+      "score": 37.97,
+      "interior_grad": 24.88,
+      "interior_std": 27.54,
+      "boundary_grad": 86.36,
+      "bbox": [
+        2575,
+        659,
+        2590,
+        721
+      ]
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "stencil_value": 29,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "stencil_value": 30,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "stencil_value": 31,
+      "pixel_area": 0,
+      "status": "not_visible_in_cad",
+      "score": 0.0,
+      "interior_grad": 0.0,
+      "interior_std": 0.0,
+      "boundary_grad": 0.0,
+      "bbox": null
+    },
+    {
+      "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "stencil_value": 32,
+      "pixel_area": 5565,
+      "status": "present",
+      "score": 62.92,
+      "interior_grad": 43.34,
+      "interior_std": 46.46,
+      "boundary_grad": 136.53,
+      "bbox": [
+        2494,
+        660,
+        2590,
+        723
+      ]
+    }
+  ]
+}

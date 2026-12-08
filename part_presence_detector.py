@@ -20,7 +20,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage
 
 
@@ -51,6 +51,36 @@ def _load_mask(mask_path: Path) -> np.ndarray:
     if arr.ndim == 3:
         return arr[:, :, 0]
     return arr
+
+
+def _load_part_mapping(json_path: Path) -> list[tuple[str, int]]:
+    """Parse part-name-to-stencil-value mappings across common JSON schemas."""
+    with open(json_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    if isinstance(data, dict):
+        first_val = next(iter(data.values()), None)
+        if isinstance(first_val, list):
+            entries = first_val
+        elif all(isinstance(v, (int, float)) for v in data.values()):
+            return [(str(k), int(v)) for k, v in data.items()]
+        elif all(isinstance(v, str) for v in data.values()):
+            return [(str(v), int(k)) for k, v in data.items()]
+        else:
+            raise ValueError(f"Unsupported JSON mapping structure in {json_path}")
+    elif isinstance(data, list):
+        entries = data
+    else:
+        raise ValueError(f"Unsupported JSON root type in {json_path}")
+
+    parsed: list[tuple[str, int]] = []
+    for entry in entries:
+        name = str(entry.get("Name") or entry.get("name") or entry.get("part_name"))
+        sv = entry.get("StencilValue", entry.get("stencil_value", entry.get("pixel_value")))
+        if sv is None:
+            raise ValueError(f"Missing stencil/pixel value in entry: {entry}")
+        parsed.append((name, int(sv)))
+    return parsed
 
 
 def _compute_part_metrics(
@@ -99,14 +129,10 @@ def analyze_parts(
     bg_grad = np.hypot(ndimage.sobel(bg_gray, axis=1), ndimage.sobel(bg_gray, axis=0))
     bg_grad_max5 = ndimage.maximum_filter(bg_grad, size=11)
 
-    with open(json_path, "r", encoding="utf-8") as f:
-        mapping = json.load(f)
-    entries = next(iter(mapping.values()))
+    entries = _load_part_mapping(json_path)
 
     results: list[PartResult] = []
-    for entry in entries:
-        sv = int(entry["StencilValue"])
-        name = str(entry["Name"])
+    for name, sv in entries:
         part_mask = mask == sv
         area = int(part_mask.sum())
 
@@ -205,13 +231,35 @@ def _draw_highlights(
 
     if label_parts and selected:
         draw = ImageDraw.Draw(out)
+        font_size = max(24, mask.shape[0] // 70)
+        try:
+            font = ImageFont.load_default(size=font_size)
+        except TypeError:
+            font = ImageFont.load_default()
+        box_w = max(3, mask.shape[0] // 600)
+        pad = max(6, font_size // 4)
+
         for p in selected:
             if p.bbox is None:
                 continue
             x0, y0, x1, y1 = p.bbox
-            draw.rectangle([x0, y0, x1, y1], outline=color + (255,), width=3)
-            label_y = max(4, y0 - 24)
-            draw.text((x0, label_y), p.name, fill=color + (255,))
+            draw.rectangle([x0, y0, x1, y1], outline=color + (255,), width=box_w)
+
+            text_bbox = draw.textbbox((0, 0), p.name, font=font)
+            tw = text_bbox[2] - text_bbox[0]
+            th = text_bbox[3] - text_bbox[1]
+            lx = min(x0, max(0, mask.shape[1] - tw - 2 * pad - 4))
+            ly = y0 - th - 2 * pad - 6
+            if ly < 4:
+                ly = min(y1 + 6, max(0, mask.shape[0] - th - 2 * pad - 4))
+
+            draw.rectangle(
+                [lx, ly, lx + tw + 2 * pad, ly + th + 2 * pad],
+                fill=(15, 23, 42, 215),
+                outline=color + (255,),
+                width=2,
+            )
+            draw.text((lx + pad, ly + pad), p.name, fill=(255, 255, 255, 255), font=font)
 
     return out.convert("RGB")
 
